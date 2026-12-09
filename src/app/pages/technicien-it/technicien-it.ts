@@ -20,6 +20,7 @@ formData = {
   Pren_tech: '',
   cont_it: '',
   adr_it: '',
+  email_it: '',
 };
 
   // injection du service 
@@ -48,6 +49,7 @@ onSubmit() {
         Pren_tech: '',
         cont_it: '',
         adr_it: '',
+        email_it: '',
       };
 
 }
